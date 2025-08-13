@@ -43,3 +43,21 @@ SNMZ-Yapi-Market/
 ├── /js                       # JavaScript dosyaları
 ├── /images                   # Görseller
 └── /php                      # Backend dosyaları
+
+
+🚀 Kurulum ve Kullanım
+Bu depoyu bilgisayarınıza klonlayın:
+
+bash
+Kopyala
+Düzenle
+git clone https://github.com/kullaniciadiniz/snmz-yapi-market.git
+Proje klasörünü açın.
+
+Dosyaları web sunucunuza (örn. Natro, cPanel, XAMPP) yükleyin.
+
+Tarayıcınızdan index.html dosyasını açarak siteyi görüntüleyin.
+
+📞 İletişim
+Geliştirici: Selçuk Gündüç
+📧 E-posta: selcuk@example.com
